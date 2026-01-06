@@ -1,0 +1,7 @@
+{
+  "name": "AssetPro: Batch Image Cropper",
+  "description": "A professional-grade image asset management tool that allows batch uploading, uniform aspect ratio cropping, real-time previews, and bulk exporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
